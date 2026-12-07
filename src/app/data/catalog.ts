@@ -10,7 +10,7 @@ export const school = {
   phoneDisplay: '+91 7668994780',
   phoneTel: '+917668994780',
   whatsappUrl: 'https://wa.me/917668994780',
-  instagramUrl: 'https://www.instagram.com/example/',
+  instagramUrl: 'https://www.instagram.com/ajay_yogasthenic',
   line: 'Rishikesh Yoga Vidya',
   tagline: 'Authentic yoga in Rishikesh, India.',
   practice:
