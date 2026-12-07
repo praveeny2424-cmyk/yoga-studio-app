@@ -52,13 +52,8 @@ p { margin: 0 0 0.8rem; }
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(8px);
 }
-.logo { display: flex; gap: 0.6rem; align-items: center; text-decoration: none; }
-.logo strong, .logo small { display: block; }
-.logo small { color: var(--muted); font-size: 0.75rem; }
-.mark {
-  width: 2.2rem; height: 2.2rem; display: grid; place-items: center;
-  background: var(--forest); color: #f6f1e7; border-radius: 50%; font-family: var(--serif);
-}
+.logo { display: flex; align-items: center; text-decoration: none; }
+.logo img { height: 5.5rem; width: auto; display: block; }
 .site-header nav { display: flex; gap: 0.9rem; align-items: center; margin-left: auto; }
 .site-header nav a { text-decoration: none; font-size: 0.92rem; }
 .site-header nav a.active { color: var(--clay); }
@@ -251,6 +246,7 @@ input, select, textarea {
   .hero, .split, .cards-3, .cards-2, .stats, .tiles, .site-footer { grid-template-columns: 1fr; }
   .tiles { grid-template-columns: 1fr 1fr; }
   .site-header .menu-btn { display: inline-block; }
+  .logo img { height: 4.25rem; }
   .site-header nav {
     display: none;
     position: absolute;
