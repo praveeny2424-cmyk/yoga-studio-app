@@ -136,6 +136,10 @@ p { margin: 0 0 0.8rem; }
 .timeline { list-style: none; padding: 0; margin: 0; }
 .timeline li { display: grid; grid-template-columns: 9rem 1fr; gap: 0.8rem; padding: 0.45rem 0; border-top: 1px solid var(--line); }
 .person { display: flex; gap: 0.8rem; align-items: center; }
+.teacher-intro { align-items: flex-start; }
+.teacher-intro > div { min-width: 0; }
+.hero-card ul { margin: 0.4rem 0 0; padding-left: 1.1rem; }
+.hero-card li { margin: 0.25rem 0; }
 .avatar {
   width: 3rem; height: 3rem; border-radius: 50%; background: var(--forest-2); color: #f6f1e7;
   display: grid; place-items: center; font-family: var(--serif); flex: none;

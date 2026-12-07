@@ -1,7 +1,7 @@
 import { DecimalPipe } from '@angular/common';
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { homeFaqs, programsByKind, reviews, school, teachers } from '../../data/catalog';
+import { homeFaqs, offerings, programsByKind, reasons, school, teachers } from '../../data/catalog';
 
 @Component({
   selector: 'app-home',
@@ -10,8 +10,9 @@ import { homeFaqs, programsByKind, reviews, school, teachers } from '../../data/
 })
 export class HomeComponent {
   readonly school = school;
+  readonly reasons = reasons;
+  readonly offerings = offerings;
   readonly courses = programsByKind('in-person').slice(0, 6);
-  readonly teachers = teachers.slice(0, 4);
-  readonly reviews = reviews;
+  readonly teacher = teachers[0];
   readonly faqs = homeFaqs;
 }

@@ -1,29 +1,52 @@
 <section class="wrap hero">
   <div>
-    <p class="kicker">{{ school.city }}</p>
-    <h1>A quiet school for learning to teach yoga.</h1>
-    <p class="lead">
-      Residential teacher trainings, short retreats, and self-paced online study.
-      This is a working starter you can rename, reprice, and publish.
-    </p>
+    <p class="kicker">{{ school.line }}</p>
+    <h1>{{ school.tagline }}</h1>
+    <p class="lead">{{ school.practice }}</p>
     <div class="actions">
       <a class="btn" routerLink="/courses">See courses</a>
       <a class="btn secondary" routerLink="/booking">Request a place</a>
     </div>
   </div>
   <div class="hero-card">
-    <p class="kicker">On campus</p>
-    <h2>Practice at dawn. Study in the afternoon. Sleep by the river path.</h2>
-    <p>Sample location: {{ school.address }}.</p>
+    <p class="kicker">{{ school.city }}</p>
+    <h2>Why practice with us?</h2>
+    <ul>
+      @for (reason of reasons; track reason) {
+        <li>{{ reason }}</li>
+      }
+    </ul>
   </div>
 </section>
 
-<section class="wrap">
-  <div class="stats">
-    <div class="stat"><strong>9</strong><span>In-person trainings and workshops</span></div>
-    <div class="stat"><strong>3</strong><span>Retreat lengths</span></div>
-    <div class="stat"><strong>2</strong><span>Online courses in the catalog</span></div>
-    <div class="stat"><strong>6</strong><span>Sample teacher profiles</span></div>
+<section class="section wrap">
+  <p class="kicker">Meet your teacher</p>
+  <div class="card person teacher-intro">
+    <div class="avatar">A</div>
+    <div>
+      <h2>{{ teacher.name }}</h2>
+      <p class="meta">{{ teacher.education }}</p>
+      <p>{{ teacher.bio }}</p>
+      <a routerLink="/teachers">Read more</a>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <p class="kicker">Our offerings</p>
+  <h2>Classes, retreats, and personal training</h2>
+  <div class="grid cards-3">
+    @for (offer of offerings; track offer.title) {
+      <article class="card">
+        <h3>{{ offer.title }}</h3>
+        <ul>
+          @for (point of offer.points; track point) {
+            <li>{{ point }}</li>
+          }
+        </ul>
+        <a [routerLink]="offer.link">{{ offer.label }}</a>
+      </article>
+    }
   </div>
 </section>
 
@@ -46,10 +69,10 @@
   <div class="wrap split">
     <div>
       <p class="kicker">The stay</p>
-      <h2>What a month includes</h2>
+      <h2>What a training month includes</h2>
       <p>Tuition, a manual, a daily timetable, and a room rate that already includes three vegetarian meals.</p>
       <p>Exams are a written paper, a practical teaching session, and attendance. The certificate comes from the school.</p>
-      <a class="btn" routerLink="/about">Read the school story</a>
+      <a class="btn" routerLink="/about">About the school</a>
     </div>
     <ul class="timeline">
       <li><span>06:00</span><strong>Hatha</strong></li>
@@ -58,36 +81,6 @@
       <li><span>16:00</span><strong>Vinyasa</strong></li>
       <li><span>17:45</span><strong>Meditation</strong></li>
     </ul>
-  </div>
-</section>
-
-<section class="section wrap">
-  <p class="kicker">Teachers</p>
-  <h2>People who hold the classes</h2>
-  <div class="grid cards-2">
-    @for (teacher of teachers; track teacher.name) {
-      <article class="card person">
-        <div class="avatar">{{ teacher.name.slice(0, 1) }}</div>
-        <div>
-          <h3>{{ teacher.name }}</h3>
-          <p class="meta">{{ teacher.expertise }} · {{ teacher.years }}</p>
-        </div>
-      </article>
-    }
-  </div>
-  <p><a routerLink="/teachers">All teachers</a></p>
-</section>
-
-<section class="section wrap">
-  <p class="kicker">Notes from students</p>
-  <h2>Sample voices, ready to replace</h2>
-  <div class="grid cards-3">
-    @for (review of reviews; track review.name) {
-      <blockquote class="card">
-        <p class="quote">“{{ review.quote }}”</p>
-        <p class="meta">{{ review.name }} · {{ review.source }}</p>
-      </blockquote>
-    }
   </div>
 </section>
 

@@ -11,9 +11,42 @@ export const school = {
   phoneTel: '+917668994780',
   whatsappUrl: 'https://wa.me/917668994780',
   instagramUrl: 'https://www.instagram.com/example/',
+  line: 'Rishikesh Yoga Vidya',
+  tagline: 'Authentic yoga in Rishikesh, India.',
+  practice:
+    'Traditional yoga, mindful movement and breathwork in the birthplace of yoga.',
   blurb:
-    'A residential and online yoga school starter. Replace this copy with your own before you publish.',
+    'Traditional yoga, mindful movement and breathwork in the birthplace of yoga. Classes, retreats, and teacher training with Ajay Pandey in Rishikesh.',
 };
+
+export const reasons = [
+  'Small group and personal attention',
+  'Traditional asana and breathwork',
+  'Focus on alignment and injury prevention',
+  'Suitable for beginner to advanced',
+  'Peaceful Rishikesh environment',
+];
+
+export const offerings = [
+  {
+    title: 'Yoga classes',
+    points: ['Beginner to advanced', 'Online and offline'],
+    link: '/courses',
+    label: 'See classes and trainings',
+  },
+  {
+    title: 'Yoga retreats',
+    points: ['3, 5, and 7 day retreats in Rishikesh', 'Stay, food, and yoga'],
+    link: '/retreats',
+    label: 'See retreats',
+  },
+  {
+    title: 'Personal training',
+    points: ['One-on-one sessions', 'Customized plans'],
+    link: '/contact',
+    label: 'Ask about a private plan',
+  },
+];
 
 const day: ScheduleBlock[] = [
   { time: '06:00 – 07:30', title: 'Hatha practice' },
@@ -409,12 +442,13 @@ export const programs: Program[] = [
 ];
 
 export const teachers: Teacher[] = [
-  { name: 'Anika Rao', years: '18 years teaching', education: 'Philosophy studies, Rishikesh', expertise: 'Philosophy and ethics', bio: 'Leads the afternoon philosophy sessions and the student council before exams.' },
-  { name: 'Dev Sharma', years: '12 years teaching', education: 'Ashtanga practice, Mysore and Rishikesh', expertise: 'Asana and sequencing', bio: 'Teaches the morning practice and the hands-on alignment lab.' },
-  { name: 'Meera Iyer', years: '9 years teaching', education: 'Yoga Nidra mentor training', expertise: 'Meditation and nidra', bio: 'Holds the evening sit and trains students to lead a short nidra.' },
-  { name: 'Kabir Nair', years: '11 years teaching', education: 'Movement anatomy coursework', expertise: 'Anatomy for teachers', bio: 'Translates joint and breath anatomy into cues a new teacher can use.' },
-  { name: 'Leela Joshi', years: '15 years teaching', education: 'Ayurveda foundation course', expertise: 'Food and daily rhythm', bio: 'Guides the kitchen briefings and the Ayurveda study circles.' },
-  { name: 'Arun Bhatt', years: '10 years teaching', education: 'Harmonium and kirtan apprenticeship', expertise: 'Sound and chant', bio: 'Runs the kirtan lab and the sound workshop.' },
+  {
+    name: 'Ajay Pandey',
+    years: 'Teaching online and in person',
+    education: '200-hour and 300-hour certified yoga teacher',
+    expertise: 'Ashtanga, alignment, and breath',
+    bio: 'I’m Ajay Pandey, a certified yoga teacher with 200-hour and 300-hour training and years of teaching experience both online and offline. My approach is simple — not just poses, but real transformation. I focus on alignment, breath, and building strength step by step so every student progresses safely and confidently. Whether you’re a complete beginner or an advanced practitioner, my goal is to help you understand your body and unlock your full potential.',
+  },
 ];
 
 export const reviews: Review[] = [
